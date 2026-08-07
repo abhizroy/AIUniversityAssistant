@@ -1,0 +1,169 @@
+.chat-input-wrapper{
+
+    padding:18px;
+
+    background:#ffffff;
+
+    border-top:1px solid #e5e7eb;
+
+}
+
+.chat-input-box{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:12px;
+
+    padding:12px 16px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:22px;
+
+    background:white;
+
+    transition:.25s;
+
+}
+
+.chat-input-box:focus-within{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+.chat-input-box textarea{
+
+    flex:1;
+
+    border:none;
+
+    resize:none;
+
+    outline:none;
+
+    font-size:15px;
+
+    max-height:180px;
+
+    min-height:26px;
+
+    font-family:inherit;
+
+    background:transparent;
+
+}
+
+.attach-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    color:#6b7280;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.2s;
+
+}
+
+.attach-btn:hover{
+
+    color:#2563eb;
+
+    transform:scale(1.08);
+
+}
+
+.send-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.2s;
+
+}
+
+.send-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.send-btn:disabled{
+
+    opacity:.5;
+
+    cursor:not-allowed;
+
+}
+
+.attached-file{
+
+    margin:12px 18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 14px;
+
+    border-radius:12px;
+
+    background:#eef2ff;
+
+    border:1px solid #c7d2fe;
+
+}
+
+.attached-file span{
+
+    font-weight:500;
+
+}
+
+.attached-file button{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}

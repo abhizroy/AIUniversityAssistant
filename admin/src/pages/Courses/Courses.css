@@ -1,0 +1,383 @@
+/* ===========================================================
+   Course Page
+=========================================================== */
+
+.courses-page{
+
+    padding:35px;
+
+    background:#F8F7F4;
+
+    min-height:100vh;
+
+}
+
+/* ===========================================================
+   Header
+=========================================================== */
+
+.courses-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.courses-header h1{
+
+    color:#0F3D3E;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.courses-header p{
+
+    color:#77746E;
+
+    font-size:15px;
+
+}
+
+/* ===========================================================
+   Add Button
+=========================================================== */
+
+.add-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.add-btn:hover{
+
+    background:#19595B;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 30px rgba(15,61,62,.25);
+
+}
+
+/* ===========================================================
+   Toolbar
+=========================================================== */
+
+.toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================================================
+   Search
+=========================================================== */
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    width:350px;
+
+    background:white;
+
+    border:2px solid #DDD4C0;
+
+    border-radius:14px;
+
+    padding:14px 18px;
+
+    transition:.3s;
+
+}
+
+.search-box:focus-within{
+
+    border-color:#0F3D3E;
+
+    box-shadow:0 0 0 5px rgba(15,61,62,.08);
+
+}
+
+.search-box svg{
+
+    color:#0F3D3E;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#0F3D3E;
+
+    font-size:15px;
+
+}
+
+/* ===========================================================
+   Table
+=========================================================== */
+
+.course-table{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+        0 15px 40px rgba(0,0,0,.08);
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#0F3D3E;
+
+    color:white;
+
+}
+
+thead th{
+
+    padding:20px;
+
+    text-align:left;
+
+    font-weight:600;
+
+}
+
+tbody td{
+
+    padding:18px 20px;
+
+    border-bottom:1px solid #ECE7DB;
+
+    color:#374151;
+
+    font-size:15px;
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#F5F2EA;
+
+}
+
+/* ===========================================================
+   Action Buttons
+=========================================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+/* ===========================================================
+   Update Button
+=========================================================== */
+
+.update-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.update-btn:hover{
+
+    background:#185355;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================================================
+   Delete Button
+=========================================================== */
+
+.delete-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#DC2626;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#B91C1C;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================================================
+   Responsive
+=========================================================== */
+
+@media(max-width:1100px){
+
+    .courses-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .toolbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+    .course-table{
+
+        overflow-x:auto;
+
+    }
+
+    table{
+
+        min-width:900px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .courses-page{
+
+        padding:20px;
+
+    }
+
+    .action-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .update-btn,
+
+    .delete-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}

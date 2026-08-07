@@ -1,0 +1,230 @@
+/* ===========================
+   NAVBAR WRAPPER
+=========================== */
+
+.navbar-wrapper{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px 40px;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:100;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    width:100%;
+    max-width:1300px;
+
+    background:#ffffff;
+
+    border-radius:22px;
+
+    padding:18px 35px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    box-sizing:border-box;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.navbar-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    text-decoration:none;
+
+    flex-shrink:0;
+
+}
+
+.logo-circle{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+}
+
+.logo-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+    line-height:1.1;
+
+}
+
+.logo-text span{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    font-weight:700;
+
+}
+
+.logo-text strong{
+
+    font-size:24px;
+
+    color:#0f172a;
+
+    font-weight:800;
+
+}
+
+/* ===========================
+   NAV LINKS
+=========================== */
+
+.navbar-links{
+
+    list-style:none;
+
+    display:flex;
+
+    gap:40px;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.navbar-links li{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.navbar-links a{
+
+    text-decoration:none;
+
+    color:#475569;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.navbar-links a:hover{
+
+    color:#2563eb;
+
+}
+
+.navbar-links .active{
+
+    color:#2563eb;
+
+}
+
+/* ===========================
+   LOGIN BUTTON
+=========================== */
+
+.login-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    flex-shrink:0;
+
+    width:auto;
+
+}
+
+.login-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:25px;
+
+    }
+
+    .navbar-links{
+
+        gap:25px;
+
+    }
+
+}

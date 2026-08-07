@@ -1,0 +1,972 @@
+/* =======================================================
+   GOOGLE FONT
+======================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* =======================================================
+   GLOBAL
+======================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:#f5f8ff;
+    color:#1f2937;
+}
+
+.home{
+    width:100%;
+    overflow:hidden;
+}
+
+/* =======================================================
+   HERO
+======================================================= */
+
+.hero{
+
+    min-height:95vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:70px;
+
+    padding:80px 8%;
+
+    background:
+    radial-gradient(circle at top right,#dbeafe 0%,transparent 35%),
+    radial-gradient(circle at bottom left,#bfdbfe 0%,transparent 35%),
+    linear-gradient(135deg,#ffffff,#eef5ff);
+
+}
+
+.hero-left{
+
+    flex:1;
+
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 20px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.hero-left h1{
+
+    font-size:58px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    margin-bottom:25px;
+
+}
+
+.hero-left h1 span{
+
+    color:#2563eb;
+
+}
+
+.hero-left p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#64748b;
+
+    max-width:650px;
+
+    margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.primary-btn{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:15px 30px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.35s;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.30);
+
+}
+
+.secondary-btn{
+
+    background:white;
+
+    border:2px solid #2563eb;
+
+    color:#2563eb;
+
+    border-radius:14px;
+
+    padding:15px 30px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.secondary-btn:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* =======================================================
+   ROBOT
+======================================================= */
+
+.hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.robot-circle{
+
+    width:380px;
+
+    height:380px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 30px 70px rgba(37,99,235,.30);
+
+    animation:floatRobot 4s ease-in-out infinite;
+
+}
+
+.robot{
+
+    color:white;
+
+    font-size:170px;
+
+}
+
+@keyframes floatRobot{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================================
+   STATS
+======================================================= */
+
+.stats{
+
+    width:84%;
+
+    margin:auto;
+
+    margin-top:-60px;
+
+    position:relative;
+
+    z-index:10;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.stat-card h2{
+
+    color:#2563eb;
+
+    font-size:42px;
+
+    margin-bottom:12px;
+
+    font-weight:700;
+
+}
+
+.stat-card p{
+
+    color:#64748b;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+/* =======================================================
+   SECTION TITLE
+======================================================= */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    color:#2563eb;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    font-size:14px;
+
+}
+
+.section-title h2{
+
+    margin-top:15px;
+
+    font-size:42px;
+
+    color:#0f172a;
+
+    margin-bottom:18px;
+
+}
+
+.section-title p{
+
+    color:#64748b;
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+/* =======================================================
+   FEATURES
+======================================================= */
+
+.features-section{
+
+    padding:120px 8% 80px;
+
+}
+
+.features-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:0 15px 40px rgba(15,23,42,.06);
+
+    border:1px solid #edf2f7;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 60px rgba(37,99,235,.15);
+
+    border-color:#2563eb;
+
+}
+
+.feature-icon{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:32px;
+
+    margin:auto;
+
+    margin-bottom:28px;
+
+    padding:20px;
+
+}
+
+.feature-card h3{
+
+    color:#0f172a;
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+}
+
+.feature-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+/* =======================================================
+   WHY CHOOSE US
+======================================================= */
+
+.why{
+
+    padding:80px 8%;
+
+    background:#ffffff;
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.why-card{
+
+    background:linear-gradient(135deg,#ffffff,#f8fbff);
+
+    border-radius:25px;
+
+    padding:45px 35px;
+
+    transition:.35s;
+
+    text-align:center;
+
+    border:1px solid #edf2f7;
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 50px rgba(37,99,235,.12);
+
+}
+
+.why-card svg{
+
+    font-size:55px;
+
+    color:#2563eb;
+
+    margin-bottom:25px;
+
+}
+
+.why-card h3{
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+    color:#0f172a;
+
+}
+
+.why-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+/* =======================================================
+   NICE HOVER EFFECT
+======================================================= */
+
+.feature-card,
+.why-card,
+.stat-card{
+
+    cursor:default;
+
+}
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:24px;
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.feature-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.feature-card:hover::before{
+
+    opacity:1;
+
+    background:linear-gradient(
+        135deg,
+        rgba(37,99,235,.03),
+        rgba(96,165,250,.03)
+    );
+
+}
+/* =======================================================
+   AI BANNER
+======================================================= */
+
+.ai-banner{
+
+    margin:90px 8%;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    box-shadow:0 25px 60px rgba(37,99,235,.35);
+
+}
+
+.ai-banner span{
+
+    font-size:15px;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+    opacity:.9;
+
+}
+
+.ai-banner h2{
+
+    font-size:42px;
+
+    margin:18px 0;
+
+}
+
+.ai-banner p{
+
+    max-width:700px;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    margin-bottom:20px;
+
+    opacity:.95;
+
+}
+
+.ai-banner small{
+
+    display:block;
+
+    font-size:14px;
+
+    opacity:.85;
+
+}
+
+.banner-btn{
+
+    background:white;
+
+    color:#2563eb;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:16px 34px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.banner-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(255,255,255,.30);
+
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+
+.footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    padding:70px 8%;
+
+    text-align:center;
+
+}
+
+.footer h2{
+
+    font-size:34px;
+
+    margin-bottom:18px;
+
+}
+
+.footer p{
+
+    color:#cbd5e1;
+
+    line-height:1.8;
+
+}
+
+.copyright{
+
+    margin-top:35px;
+
+    font-size:14px;
+
+    opacity:.7;
+
+}
+
+/* =======================================================
+   RESPONSIVE
+======================================================= */
+
+@media(max-width:1200px){
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-left p{
+
+    margin:auto;
+
+    margin-bottom:40px;
+
+}
+
+.stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.features-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.why-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.ai-banner{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:60px 6%;
+
+}
+
+.hero-left h1{
+
+    font-size:42px;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.robot-circle{
+
+    width:260px;
+
+    height:260px;
+
+}
+
+.robot{
+
+    font-size:110px;
+
+}
+
+.stats{
+
+    width:90%;
+
+    grid-template-columns:1fr;
+
+    margin-top:-30px;
+
+}
+
+.features-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.why-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+}
+
+.ai-banner{
+
+    margin:60px 6%;
+
+    padding:40px 30px;
+
+}
+
+.ai-banner h2{
+
+    font-size:32px;
+
+}
+
+.banner-btn{
+
+    width:100%;
+
+}
+
+.footer{
+
+    padding:50px 6%;
+
+}
+
+.footer h2{
+
+    font-size:28px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero-left h1{
+
+    font-size:34px;
+
+}
+
+.hero-tag{
+
+    font-size:12px;
+
+}
+
+.robot-circle{
+
+    width:210px;
+
+    height:210px;
+
+}
+
+.robot{
+
+    font-size:90px;
+
+}
+
+.feature-card{
+
+    padding:30px 20px;
+
+}
+
+.why-card{
+
+    padding:30px 20px;
+
+}
+
+.ai-banner h2{
+
+    font-size:26px;
+
+}
+
+.ai-banner p{
+
+    font-size:15px;
+
+}
+
+}
+
+.robot-circle{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(255,255,255,.8);
+    border:1px solid rgba(37,99,235,.15);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    backdrop-filter:blur(15px);
+    box-shadow:0 30px 70px rgba(37,99,235,.15);
+}
+
+.robot{
+    font-size:125px;
+    color:#2563eb;
+}

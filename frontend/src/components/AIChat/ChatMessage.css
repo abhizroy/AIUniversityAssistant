@@ -1,0 +1,393 @@
+.message-row{
+
+display:flex;
+
+margin:18px 0;
+
+}
+
+.message-row.user{
+
+justify-content:flex-end;
+
+}
+
+.message-row.assistant{
+
+justify-content:flex-start;
+
+}
+
+.message{
+
+max-width:70%;
+
+padding:15px 18px;
+
+border-radius:14px;
+
+font-size:15px;
+
+line-height:1.6;
+
+word-break:break-word;
+
+white-space:pre-wrap;
+
+}
+
+.user-message{
+
+background:#2563eb;
+
+color:white;
+
+border-bottom-right-radius:5px;
+
+}
+
+.assistant-message{
+
+background:#f3f4f6;
+
+color:#111827;
+
+border-bottom-left-radius:5px;
+
+border:1px solid #e5e7eb;
+
+}
+
+.message {
+    max-width: 75%;
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    line-height: 1.7;
+    word-break: break-word;
+    animation: fadeIn .25s ease;
+}
+
+.user-message {
+    margin-left: auto;
+    background: #2563eb;
+    color: white;
+}
+
+.ai-message {
+    margin-right: auto;
+    background: white;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+.message h1,
+.message h2,
+.message h3 {
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.message p {
+    margin: 10px 0;
+}
+
+.message ul,
+.message ol {
+    padding-left: 25px;
+}
+
+.message code {
+    background: #eeeeee;
+    padding: 2px 6px;
+    border-radius: 5px;
+}
+
+.message pre {
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.message table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.message table,
+.message th,
+.message td {
+    border: 1px solid #ccc;
+}
+
+.message th,
+.message td {
+    padding: 10px;
+}
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Better Markdown Styling
+========================================== */
+
+.message h1{
+    font-size:32px;
+    margin:18px 0 12px;
+    font-weight:700;
+}
+
+.message h2{
+    font-size:26px;
+    margin:16px 0 10px;
+    font-weight:700;
+}
+
+.message h3{
+    font-size:22px;
+    margin:14px 0 8px;
+    font-weight:600;
+}
+
+.message h4{
+    font-size:18px;
+    margin:12px 0;
+    font-weight:600;
+}
+
+.message p{
+    margin:12px 0;
+}
+
+.message strong{
+    font-weight:700;
+}
+
+.message em{
+    font-style:italic;
+}
+
+.message blockquote{
+
+    border-left:4px solid #2563eb;
+
+    padding-left:16px;
+
+    margin:16px 0;
+
+    color:#4b5563;
+
+    font-style:italic;
+
+}
+
+.message ul,
+.message ol{
+
+    padding-left:28px;
+
+    margin:12px 0;
+
+}
+
+.message li{
+
+    margin:6px 0;
+
+}
+
+.message hr{
+
+    border:none;
+
+    border-top:1px solid #d1d5db;
+
+    margin:20px 0;
+
+}
+
+.message a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.message a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* Code Block */
+
+.message pre{
+
+    margin:18px 0 !important;
+
+    border-radius:12px !important;
+
+    overflow:auto;
+
+    font-size:14px;
+
+}
+
+/* Inline Code */
+
+.message :not(pre) > code{
+
+    background:#eef2ff;
+
+    color:#1d4ed8;
+
+    padding:3px 7px;
+
+    border-radius:6px;
+
+    font-size:14px;
+
+    font-family:Consolas, monospace;
+
+}
+
+/* Tables */
+
+.message table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin:20px 0;
+
+    overflow:hidden;
+
+    border-radius:10px;
+
+}
+
+.message th{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+.message td{
+
+    padding:12px;
+
+    border:1px solid #d1d5db;
+
+}
+
+.message tr:nth-child(even){
+
+    background:#f9fafb;
+
+}
+
+/* Images */
+
+.message img{
+
+    max-width:100%;
+
+    border-radius:10px;
+
+    margin:15px 0;
+
+}
+
+/* Smooth appearance */
+
+.message *{
+
+    animation:fadeIn .15s ease;
+
+}
+
+/* ==========================
+   Copy Button
+========================== */
+
+.assistant-message{
+
+    position: relative;
+
+    padding-top: 48px;   /* Space for button */
+
+}
+
+.copy-button{
+
+    position: absolute;
+
+    top: 12px;
+
+    right: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    background: #2563eb;
+
+    color: #fff;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 6px 12px;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    transition: all .2s ease;
+
+}
+
+.assistant-message:hover .copy-button{
+
+    opacity: 1;
+
+}
+
+.copy-button:hover{
+
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+}

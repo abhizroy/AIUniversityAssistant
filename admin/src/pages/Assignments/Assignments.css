@@ -1,0 +1,461 @@
+/* ==========================================
+   Assignment Page
+========================================== */
+
+.assignments-page{
+
+    padding:35px;
+
+    background:#F8F7F4;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.assignments-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.assignments-header h1{
+
+    color:#0F3D3E;
+
+    font-size:34px;
+
+    margin-bottom:6px;
+
+}
+
+.assignments-header p{
+
+    color:#7B7568;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   Add Button
+========================================== */
+
+.add-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 22px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.add-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#185355;
+
+    box-shadow:0 15px 30px rgba(15,61,62,.25);
+
+}
+
+/* ==========================================
+   Toolbar
+========================================== */
+
+.toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================================
+   Search
+========================================== */
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    width:340px;
+
+    background:white;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    border:2px solid #DDD4C0;
+
+    transition:.3s;
+
+}
+
+.search-box:focus-within{
+
+    border-color:#0F3D3E;
+
+    box-shadow:0 0 0 5px rgba(15,61,62,.08);
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#0F3D3E;
+
+    font-size:15px;
+
+}
+
+.search-box svg{
+
+    color:#0F3D3E;
+
+}
+
+/* ==========================================
+   Table
+========================================== */
+
+.assignment-table{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.08);
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#0F3D3E;
+
+    color:white;
+
+}
+
+thead th{
+
+    padding:20px;
+
+    text-align:left;
+
+    font-weight:600;
+
+}
+
+tbody td{
+
+    padding:18px 20px;
+
+    border-bottom:1px solid #ECE7DB;
+
+    color:#374151;
+
+    font-size:15px;
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#F5F2EA;
+
+}
+
+/* ==========================================
+   Assignment Count
+========================================== */
+
+.assignment-count{
+
+    background:#E8F4F1;
+
+    color:#0F3D3E;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    display:inline-block;
+
+}
+
+/* ==========================================
+   Expanded Assignment List
+========================================== */
+
+.assignment-list-row{
+
+    background:#FBFAF7;
+
+}
+
+.assignment-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    padding:20px;
+
+    color:#4B5563;
+
+}
+
+.assignment-list div{
+
+    background:#F4F1E8;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    border-left:4px solid #0F3D3E;
+
+}
+
+/* ==========================================
+   Action Buttons
+========================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+   View
+========================================== */
+
+.view-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.view-btn:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   Update
+========================================== */
+
+.update-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.update-btn:hover{
+
+    background:#185355;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   Delete
+========================================== */
+
+.delete-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#DC2626;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#B91C1C;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:1000px){
+
+.assignments-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.toolbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.assignment-table{
+
+overflow:auto;
+
+}
+
+table{
+
+min-width:950px;
+
+}
+
+.action-buttons{
+
+flex-wrap:nowrap;
+
+}
+
+}

@@ -1,0 +1,455 @@
+/* =====================================================
+   Overlay
+===================================================== */
+
+.modal-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(6px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+    animation:fadeIn .3s ease;
+
+}
+
+/* =====================================================
+   Modal
+===================================================== */
+
+.assignment-modal{
+
+    width:650px;
+
+    max-height:90vh;
+
+    overflow-y:auto;
+
+    background:#F8F7F4;
+
+    border-radius:24px;
+
+    padding:35px;
+
+    border:1px solid rgba(216,209,188,.45);
+
+    box-shadow:
+
+        0 35px 70px rgba(0,0,0,.25),
+
+        0 10px 30px rgba(15,61,62,.12);
+
+    animation:popup .35s ease;
+
+}
+
+/* =====================================================
+   Scrollbar
+===================================================== */
+
+.assignment-modal::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.assignment-modal::-webkit-scrollbar-thumb{
+
+    background:#0F3D3E;
+
+    border-radius:20px;
+
+}
+
+/* =====================================================
+   Heading
+===================================================== */
+
+.assignment-modal h2{
+
+    text-align:center;
+
+    color:#0F3D3E;
+
+    font-size:30px;
+
+    margin-bottom:30px;
+
+}
+
+/* =====================================================
+   Form
+===================================================== */
+
+.assignment-modal form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* =====================================================
+   Labels
+===================================================== */
+
+.assignment-modal label{
+
+    margin-top:16px;
+
+    margin-bottom:8px;
+
+    color:#0F3D3E;
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   Inputs
+===================================================== */
+
+.assignment-modal input{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    border:2px solid #DDD4C0;
+
+    border-radius:14px;
+
+    outline:none;
+
+    background:white;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    box-sizing:border-box;
+
+}
+
+.assignment-modal input:focus{
+
+    border-color:#0F3D3E;
+
+    box-shadow:0 0 0 5px rgba(15,61,62,.08);
+
+}
+
+.assignment-modal input:disabled{
+
+    background:#EFE9DA;
+
+    cursor:not-allowed;
+
+}
+
+/* =====================================================
+   Assignment Input
+===================================================== */
+
+.assignment-input{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.assignment-input input{
+
+    flex:1;
+
+}
+
+.add-assignment-btn{
+
+    width:56px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.add-assignment-btn:hover{
+
+    background:#185355;
+
+    transform:translateY(-2px);
+
+}
+
+/* =====================================================
+   Assignment Preview
+===================================================== */
+
+.assignment-preview{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-top:5px;
+
+}
+
+/* =====================================================
+   Assignment Chip
+===================================================== */
+
+.assignment-chip{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#F4F1E8;
+
+    border-left:5px solid #0F3D3E;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.assignment-chip:hover{
+
+    transform:translateX(5px);
+
+}
+
+.assignment-chip span{
+
+    color:#0F3D3E;
+
+    font-weight:500;
+
+}
+
+.assignment-chip button{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#DC2626;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.assignment-chip button:hover{
+
+    background:#B91C1C;
+
+    transform:scale(1.08);
+
+}
+
+/* =====================================================
+   Buttons
+===================================================== */
+
+.modal-buttons{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    margin-top:35px;
+
+}
+
+.cancel-btn{
+
+    padding:14px 28px;
+
+    border:2px solid #DDD4C0;
+
+    background:white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:#0F3D3E;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.cancel-btn:hover{
+
+    background:#EFE9DA;
+
+}
+
+.save-btn{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#0F3D3E;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.save-btn:hover{
+
+    background:#185355;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 30px rgba(15,61,62,.25);
+
+}
+
+/* =====================================================
+   Animations
+===================================================== */
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px) scale(.95);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* =====================================================
+   Responsive
+===================================================== */
+
+@media(max-width:768px){
+
+    .assignment-modal{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    .assignment-input{
+
+        flex-direction:column;
+
+    }
+
+    .add-assignment-btn{
+
+        width:100%;
+
+        height:50px;
+
+    }
+
+    .modal-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .cancel-btn,
+
+    .save-btn{
+
+        width:100%;
+
+    }
+
+}

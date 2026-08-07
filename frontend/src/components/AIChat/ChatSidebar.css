@@ -1,0 +1,226 @@
+.chat-sidebar{
+    width:280px;
+    background:#111827;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+    border-right:1px solid #1f2937;
+}
+
+/* =========================
+   New Chat Button
+========================= */
+
+.new-chat-btn{
+    padding:14px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    border-radius:12px;
+    cursor:pointer;
+    margin-bottom:18px;
+    transition:.25s;
+}
+
+.new-chat-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+/* =========================
+   Search
+========================= */
+
+.search-container{
+    position:relative;
+    margin-bottom:18px;
+}
+
+.chat-search{
+    width:100%;
+    padding:12px 42px 12px 14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#1f2937;
+    color:white;
+    font-size:14px;
+    box-sizing:border-box;
+}
+
+.chat-search::placeholder{
+    color:#9ca3af;
+}
+
+.clear-search{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    border:none;
+    background:none;
+    color:#9ca3af;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.clear-search:hover{
+    color:white;
+}
+
+/* =========================
+   Chat List
+========================= */
+
+.chat-list{
+    flex:1;
+    overflow-y:auto;
+    padding-right:4px;
+}
+
+.chat-list::-webkit-scrollbar{
+    width:6px;
+}
+
+.chat-list::-webkit-scrollbar-thumb{
+    background:#374151;
+    border-radius:10px;
+}
+
+/* =========================
+   Chat Item
+========================= */
+
+.chat-item{
+
+    padding:12px 14px;
+
+    margin-bottom:12px;
+
+    background:#1f2937;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.chat-item:hover{
+
+    background:#374151;
+
+    transform:translateX(3px);
+
+}
+
+.active-chat{
+
+    background:#2563eb;
+
+    box-shadow:0 0 12px rgba(37,99,235,.35);
+
+}
+
+.chat-item span{
+
+    flex:1;
+
+    overflow:hidden;
+
+    white-space:nowrap;
+
+    text-overflow:ellipsis;
+
+    font-size:14px;
+
+}
+
+.chat-item input{
+
+    width:100%;
+
+    padding:8px;
+
+    border:none;
+
+    border-radius:8px;
+
+    outline:none;
+
+    background:white;
+
+}
+
+/* =========================
+   Action Buttons
+========================= */
+
+.chat-actions{
+
+    display:flex;
+
+    gap:6px;
+
+    margin-left:10px;
+
+}
+
+.chat-actions button{
+
+    width:30px;
+
+    height:30px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:transparent;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.chat-actions button:hover{
+
+    background:rgba(255,255,255,.12);
+
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.no-chat{
+
+    text-align:center;
+
+    color:#9ca3af;
+
+    margin-top:50px;
+
+    font-size:14px;
+
+}
+
+.chat-actions button:first-child{
+    color:#facc15;
+}
+
+.chat-actions button:first-child:hover{
+    background:rgba(250,204,21,.15);
+}
